@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+}
+
+.demo-notice {
+  background-color: #efe5d7;
+  color: #6B4F3B;
+  text-align: center;
+  font-size: 14px;
+  padding: 12px 15px;
+  line-height: 1.6;
+}
+
+body {
+  background-color: #faf7f2;
+  color: #333333;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: serif;
+}
+
+header {
+  background-color: #6B4F3B;
+  color: #ffffff;
+  text-align: center;
+}
+
+.menu-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+h2,
+h3 {
+  color: #6B4F3B;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px 0;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.menu-item {
+  background-color: #ffffff;
+  width: 280px;
+  padding: 20px;
+  border-radius: 30px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.22);
+}
+
+.menu-item img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-button {
+  background-color: #6B4F3B;
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+section {
+  padding: 60px 20px;
+}
+
+#store-description,
+#access,
+#opening-hours {
+  text-align: center;
+}
+
+#store-description p {
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+footer {
+  background-color: #6B4F3B;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  letter-spacing: 6px;
+}
+
+.price{
+  color: #6B4F3B;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 768px) {
+  .menu-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu-item {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+    letter-spacing: 6px;
+  }
+
+  .hero {
+    height: 350px;
+    padding: 0 20px;
+  }
+
+  section {
+    padding: 40px 15px;
+  }
+
+  nav {
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 15px 10px;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce){
+  html {
+    scroll-behavior: auto;
+  }
+}
